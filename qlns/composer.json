@@ -1,0 +1,5 @@
+{
+    "require": {
+        "mshadydev/zkteco-php": "dev-master"
+    }
+}
